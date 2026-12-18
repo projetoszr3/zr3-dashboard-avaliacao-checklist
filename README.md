@@ -12,4 +12,11 @@ Dashboard da nota diária de utilização do Cheki por setor (Obras, Projetos, C
 - Pontuação mensal = 2/3 × (média dos últimos 30 dias ÷ 10) para Obras, Projetos e Comercial; total máximo 2,00. Demais setores não pontua.
 
 ## Dados
-Página estática (`index.html`, arquivo único) com os dados reconstruídos do Cheki desde 01/07/2026. A data da extração aparece no topo da página. Para atualizar, substituir o `index.html` por uma nova versão gerada.
+Página estática (`index.html`, arquivo único) com os dados reconstruídos do Cheki desde 01/07/2026. A data da extração aparece no topo da página.
+
+Arquivos da última extração (já embutidos no `index.html`):
+- `dados-series.json`: quantidades por dia e por setor (bases e pendências de cada indicador).
+- `dados-itens.json`: demandas fora do critério, dia a dia, com responsável.
+- `dados-documentos.json`: documentos pendentes no Controle de Documentos.
+
+Para atualizar: nova extração no Cheki, novos arquivos de dados e novo `index.html`.
